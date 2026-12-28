@@ -1,0 +1,10 @@
+# raw personal data: never commit
+watch-history.json
+search-history.json
+Takeout/
+*.zip
+
+# python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
